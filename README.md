@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hey folks, I'm CrimsonCosmic78 🍵
 
-<!--
-**CrimsonCosmic78/CrimsonCosmic78** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · Bulgarian, Croatian & a bit of Greek
 
-Here are some ideas to get you started:
+I'm a self-taught programmer. Runs on caffeine and curiosity. Writing from Perth Australia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I build with
+
+- PHP, Ruby, TypeScript & React, Haskell, Kotlin
+
+## Away from the keyboard
+
+- Never far from bug bounties
+- Will happily debate editor themes
+
+## Interests
+
+- developer tooling
+- Python
+
+## Random fact
+
+- ⚡ I debug better after coffee.
+
+## About me
+
+- 📍 Based in Perth Australia
+- 🎯 Interested in developer tooling and Python
+- 🔭 Currently building a local-first app
